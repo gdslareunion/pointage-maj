@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 204,
-    "versionName": "2.0.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.4.apk",
-    "notes": "Petite ligne des fêtes à partir du 19 décembre. Onglet Contacts : numéros utiles et « Que faire si… »."
+    "versionCode": 205,
+    "versionName": "2.0.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.5.apk",
+    "notes": "Nouveau bouton « 🚗 Arrivée en visite » pour commencer directement chez un client. Deux visites de suite possibles sans repasser par l'agence."
   },
   "gerant": {
-    "versionCode": 204,
-    "versionName": "2.0.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.4.apk",
-    "notes": "Ligne des fêtes (à partir du 19/12). 9 fiches « Que faire si… » officielles du réseau, en brouillon : à relire et publier dans Réglages."
+    "versionCode": 205,
+    "versionName": "2.0.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.5.apk",
+    "notes": "Bouton « Arrivée en visite », deux visites de suite, Père Noël un peu plus bas."
   }
 }
