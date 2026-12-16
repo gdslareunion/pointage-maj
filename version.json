@@ -1,4 +1,4 @@
 {
-  "salariees": {"versionCode": 141, "versionName": "1.4.1", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.1.apk", "notes": ""},
-  "gerant": {"versionCode": 141, "versionName": "1.4.1", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.1.apk", "notes": ""}
+  "salariees": {"versionCode": 142, "versionName": "1.4.2", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.2.apk", "notes": "Rappel avant chaque visite prévue, avec annonce à voix haute (réglable)."},
+  "gerant": {"versionCode": 142, "versionName": "1.4.2", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.2.apk", "notes": "Rappel avant chaque visite prévue, avec annonce à voix haute (réglable)."}
 }
