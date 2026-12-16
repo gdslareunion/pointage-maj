@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 163,
-    "versionName": "1.6.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.3.apk",
-    "notes": "Écran plus clair, onglet Équipe, onglet Contacts (institutions par secteur avec adresses et mails), demandes de congé, « Y aller », pense-bêtes."
+    "versionCode": 164,
+    "versionName": "1.6.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.4.apk",
+    "notes": "Écran plus clair, onglet Équipe, onglet Contacts (62 institutions et associations par secteur, avec adresses et mails), demandes de congé, « Y aller », pense-bêtes."
   },
   "gerant": {
-    "versionCode": 163,
-    "versionName": "1.6.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.3.apk",
-    "notes": "Onglet Contacts : institutions par secteur (Sud, Nord, Est, Ouest) avec adresses et mails."
+    "versionCode": 164,
+    "versionName": "1.6.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.4.apk",
+    "notes": "Onglet Contacts : 62 institutions et associations pour les publics fragiles, par secteur, avec adresses et mails."
   }
 }
