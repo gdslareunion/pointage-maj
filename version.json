@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 205,
-    "versionName": "2.0.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.5.apk",
-    "notes": "Nouveau bouton « 🚗 Arrivée en visite » pour commencer directement chez un client. Deux visites de suite possibles sans repasser par l'agence."
+    "versionCode": 206,
+    "versionName": "2.0.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.6.apk",
+    "notes": "« Mes heures » : flèches pour revoir les semaines et mois passés et confirmer le bon mois. Chez un client, la voiture est garée et le bouton devient « Autre visite ». Petites corrections."
   },
   "gerant": {
-    "versionCode": 205,
-    "versionName": "2.0.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.5.apk",
-    "notes": "Bouton « Arrivée en visite », deux visites de suite, Père Noël un peu plus bas."
+    "versionCode": 206,
+    "versionName": "2.0.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.6.apk",
+    "notes": "Vérification complète : cases Retard/Oubli du Relevé qui trient, pastille sans les essais, remarques de pointages incohérents, Paie sur le mois précédent en début de mois."
   }
 }
