@@ -1,4 +1,14 @@
 {
-  "salariees": {"versionCode": 145, "versionName": "1.4.5", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.5.apk", "notes": "Vos prochains jours prévus (visites, formations, absences) sur l'écran Pointer."},
-  "gerant": {"versionCode": 145, "versionName": "1.4.5", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.5.apk", "notes": "Vos prochains jours prévus (visites, formations, absences) sur l'écran Pointer."}
+  "salariees": {
+    "versionCode": 146,
+    "versionName": "1.4.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.6.apk",
+    "notes": "Vos prochains jours prévus, la voix des rappels corrigée, et les prochaines mises à jour sans appui."
+  },
+  "gerant": {
+    "versionCode": 146,
+    "versionName": "1.4.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.6.apk",
+    "notes": "Vos prochains jours prévus, la voix des rappels corrigée, et les prochaines mises à jour sans appui."
+  }
 }
