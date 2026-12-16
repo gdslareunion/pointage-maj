@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 168,
-    "versionName": "1.6.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.8.apk",
-    "notes": "Onglet Contacts : 118 contacts par secteur, avec une courte explication sous chaque nom, et recherche. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
+    "versionCode": 169,
+    "versionName": "1.6.9",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.9.apk",
+    "notes": "Onglet Contacts : 118 contacts par secteur ; appui sur un nom pour voir ce que fait l'organisme ; recherche. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
   },
   "gerant": {
-    "versionCode": 168,
-    "versionName": "1.6.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.8.apk",
-    "notes": "Courte explication sous chaque contact de l'annuaire."
+    "versionCode": 169,
+    "versionName": "1.6.9",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.9.apk",
+    "notes": "Explication de chaque contact en déroulé (appui sur le nom)."
   }
 }
