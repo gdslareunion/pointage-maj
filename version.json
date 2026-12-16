@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 150,
-    "versionName": "1.5.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.0.apk",
-    "notes": "Correction de l'installation des mises à jour sur les téléphones Xiaomi."
+    "versionCode": 153,
+    "versionName": "1.5.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.3.apk",
+    "notes": "Les mises à jour sont repérées dès que vous revenez sur l'appli."
   },
   "gerant": {
-    "versionCode": 152,
-    "versionName": "1.5.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.2.apk",
-    "notes": "Essai de mise à jour en un seul appui (rien ne change dans l'appli)."
+    "versionCode": 153,
+    "versionName": "1.5.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.3.apk",
+    "notes": "Les mises à jour sont repérées dès que vous revenez sur l'appli."
   }
 }
