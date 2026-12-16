@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 153,
-    "versionName": "1.5.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.3.apk",
-    "notes": "Les mises à jour sont repérées dès que vous revenez sur l'appli."
+    "versionCode": 154,
+    "versionName": "1.5.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.4.apk",
+    "notes": "Installation des mises à jour fiabilisée."
   },
   "gerant": {
-    "versionCode": 153,
-    "versionName": "1.5.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.3.apk",
-    "notes": "Les mises à jour sont repérées dès que vous revenez sur l'appli."
+    "versionCode": 154,
+    "versionName": "1.5.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.4.apk",
+    "notes": "Installation des mises à jour fiabilisée."
   }
 }
