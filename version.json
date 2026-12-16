@@ -1,4 +1,4 @@
 {
-  "salariees": {"versionCode": 143, "versionName": "1.4.3", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.3.apk", "notes": "Messages en direct (même appli fermée) et rappel des rendez-vous avec la voix."},
-  "gerant": {"versionCode": 143, "versionName": "1.4.3", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.3.apk", "notes": "Messages en direct (même appli fermée) et rappel des rendez-vous avec la voix."}
+  "salariees": {"versionCode": 144, "versionName": "1.4.4", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.4.apk", "notes": "Correction : la voix des rappels de rendez-vous fonctionne."},
+  "gerant": {"versionCode": 144, "versionName": "1.4.4", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.4.apk", "notes": "Correction : la voix des rappels de rendez-vous fonctionne."}
 }
