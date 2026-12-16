@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 161,
-    "versionName": "1.6.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.1.apk",
-    "notes": "Écran plus clair, onglet Équipe (transmissions, planning, numéros), demandes de congé, « Y aller » pour les visites, pense-bêtes."
+    "versionCode": 162,
+    "versionName": "1.6.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.2.apk",
+    "notes": "Écran plus clair, onglet Équipe (transmissions, planning, annuaire avec adresses), demandes de congé, « Y aller » pour les visites, pense-bêtes."
   },
   "gerant": {
-    "versionCode": 161,
-    "versionName": "1.6.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.1.apk",
-    "notes": "Notification dès qu'une salariée envoie une demande de congé, d'absence ou de correction."
+    "versionCode": 162,
+    "versionName": "1.6.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.2.apk",
+    "notes": "Annuaire complet avec adresses (équipe, ASA, MDPH, CLIC, CCAS), notification des nouvelles demandes."
   }
 }
