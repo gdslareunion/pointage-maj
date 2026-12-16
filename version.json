@@ -6,9 +6,9 @@
     "notes": "Correction de l'installation des mises à jour sur les téléphones Xiaomi."
   },
   "gerant": {
-    "versionCode": 150,
-    "versionName": "1.5.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.0.apk",
-    "notes": "Correction de l'installation des mises à jour sur les téléphones Xiaomi."
+    "versionCode": 151,
+    "versionName": "1.5.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.1.apk",
+    "notes": "Calendrier : qui sera à l'agence le jour choisi."
   }
 }
