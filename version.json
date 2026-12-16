@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 191,
-    "versionName": "1.9.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.1.apk",
-    "notes": "Nouveau style sur tous les onglets ; Messages en couleurs (groupes, conversations privées, réponses rapides en boutons)."
+    "versionCode": 192,
+    "versionName": "1.9.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.2.apk",
+    "notes": "Nouveau style sur tous les onglets ; Messages en couleurs ; message clair si la base ne répond pas."
   },
   "gerant": {
-    "versionCode": 191,
-    "versionName": "1.9.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.1.apk",
-    "notes": "Messages, Relevé et Jours au nouveau style : bandeaux de couleur, jours en couleur selon leur état, visites, formations et absences en couleur."
+    "versionCode": 192,
+    "versionName": "1.9.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.2.apk",
+    "notes": "Réglages : la liste des salariées s'affiche tout de suite ; message clair si la base ne répond pas (au lieu de « Aucune salariée »)."
   }
 }
