@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 181,
-    "versionName": "1.8.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.8.1.apk",
-    "notes": "Contacts plus clair : une carte par contact avec boutons Appeler, Y aller, Mail, ⓘ ; favoris, notes, partager ; contacts utiles des visites."
+    "versionCode": 190,
+    "versionName": "1.9.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.0.apk",
+    "notes": "Nouveau style sur tous les onglets : bandeaux de couleur, cartes avec liseré, état des jours et des demandes en couleur. Contacts, favoris, notes, contacts utiles des visites."
   },
   "gerant": {
-    "versionCode": 181,
-    "versionName": "1.8.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.8.1.apk",
-    "notes": "Contacts plus clair : cartes et gros boutons."
+    "versionCode": 190,
+    "versionName": "1.9.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.0.apk",
+    "notes": "Nouveau style sur tous les onglets (bandeaux de couleur, cartes avec liseré), Réglages en bandeaux repliables."
   }
 }
