@@ -6,9 +6,9 @@
     "notes": "Installation des mises à jour fiabilisée."
   },
   "gerant": {
-    "versionCode": 157,
-    "versionName": "1.5.7",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.7.apk",
-    "notes": "Réglages réorganisés en rubriques repliables, avec les erreurs signalées."
+    "versionCode": 158,
+    "versionName": "1.5.8",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.8.apk",
+    "notes": "Qui est là : « Écran actualisé automatiquement chaque minute »."
   }
 }
