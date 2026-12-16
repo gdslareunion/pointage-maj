@@ -6,9 +6,9 @@
     "notes": "Écran plus clair, onglet Équipe (transmissions, planning, numéros), demandes de congé, « Y aller » pour les visites, pense-bêtes."
   },
   "gerant": {
-    "versionCode": 160,
-    "versionName": "1.6.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.0.apk",
-    "notes": "Congés à valider, transmissions de l'équipe, note et numéros de l'équipe, notification « Messagerie active » masquable."
+    "versionCode": 161,
+    "versionName": "1.6.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.1.apk",
+    "notes": "Notification dès qu'une salariée envoie une demande de congé, d'absence ou de correction."
   }
 }
