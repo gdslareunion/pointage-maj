@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 201,
-    "versionName": "2.0.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.1.apk",
-    "notes": "Version animée : petits effets sur les boutons et les pointages, petite voiture en visite. « Mes pense-bêtes » s'appelle maintenant « À faire ». Réglage ⚙ → Effets visuels."
+    "versionCode": 202,
+    "versionName": "2.0.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.2.apk",
+    "notes": "Version animée : effets sur les boutons et les pointages, petite voiture en visite, neige de décembre, « Bon week-end » le vendredi, avion en papier pour les messages. « Mes pense-bêtes » devient « À faire ». Réglage ⚙ → Effets visuels."
   },
   "gerant": {
-    "versionCode": 201,
-    "versionName": "2.0.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.1.apk",
-    "notes": "« Mes pense-bêtes » devient « À faire »."
+    "versionCode": 202,
+    "versionName": "2.0.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.2.apk",
+    "notes": "Neige et guirlande en décembre, jours fériés annoncés, Bon week-end, Bon retour de visite, avion en papier, logo pour actualiser."
   }
 }
