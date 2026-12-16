@@ -1,4 +1,4 @@
 {
-  "salariees": {"versionCode": 144, "versionName": "1.4.4", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.4.apk", "notes": "Correction : la voix des rappels de rendez-vous fonctionne."},
-  "gerant": {"versionCode": 144, "versionName": "1.4.4", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.4.apk", "notes": "Correction : la voix des rappels de rendez-vous fonctionne."}
+  "salariees": {"versionCode": 145, "versionName": "1.4.5", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.5.apk", "notes": "Vos prochains jours prévus (visites, formations, absences) sur l'écran Pointer."},
+  "gerant": {"versionCode": 145, "versionName": "1.4.5", "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.5.apk", "notes": "Vos prochains jours prévus (visites, formations, absences) sur l'écran Pointer."}
 }
