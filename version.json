@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 165,
-    "versionName": "1.6.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.5.apk",
-    "notes": "Onglet Contacts : 121 institutions, numéros d'urgence et d'écoute, par secteur, avec recherche par premières lettres. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
+    "versionCode": 166,
+    "versionName": "1.6.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.6.apk",
+    "notes": "Onglet Contacts : 111 contacts utiles pour l'aide à domicile, par secteur, avec recherche. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
   },
   "gerant": {
-    "versionCode": 165,
-    "versionName": "1.6.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.5.apk",
-    "notes": "Onglet Contacts : 121 contacts pour les publics fragiles (urgences, écoute, hôpitaux, France Services…), recherche par premières lettres."
+    "versionCode": 166,
+    "versionName": "1.6.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.6.apk",
+    "notes": "Contacts triés (111, utiles pour l'aide à domicile) ; ✕ pour retirer un contact pour toute l'équipe."
   }
 }
