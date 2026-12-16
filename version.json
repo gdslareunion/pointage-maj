@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 162,
-    "versionName": "1.6.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.2.apk",
-    "notes": "Écran plus clair, onglet Équipe (transmissions, planning, annuaire avec adresses), demandes de congé, « Y aller » pour les visites, pense-bêtes."
+    "versionCode": 163,
+    "versionName": "1.6.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.3.apk",
+    "notes": "Écran plus clair, onglet Équipe, onglet Contacts (institutions par secteur avec adresses et mails), demandes de congé, « Y aller », pense-bêtes."
   },
   "gerant": {
-    "versionCode": 162,
-    "versionName": "1.6.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.2.apk",
-    "notes": "Annuaire complet avec adresses (équipe, ASA, MDPH, CLIC, CCAS), notification des nouvelles demandes."
+    "versionCode": 163,
+    "versionName": "1.6.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.3.apk",
+    "notes": "Onglet Contacts : institutions par secteur (Sud, Nord, Est, Ouest) avec adresses et mails."
   }
 }
