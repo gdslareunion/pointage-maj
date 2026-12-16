@@ -1,9 +1,9 @@
 {
   "salariees": {
-    "versionCode": 154,
-    "versionName": "1.5.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.4.apk",
-    "notes": "Installation des mises à jour fiabilisée."
+    "versionCode": 160,
+    "versionName": "1.6.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.6.0.apk",
+    "notes": "Écran plus clair, onglet Équipe (transmissions, planning, numéros), demandes de congé, « Y aller » pour les visites, pense-bêtes."
   },
   "gerant": {
     "versionCode": 160,
