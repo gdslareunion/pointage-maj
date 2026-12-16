@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 203,
-    "versionName": "2.0.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.3.apk",
-    "notes": "Ambiance de décembre : flamboyant, Père Noël en traîneau, pétales, lumières et étoiles. Effets sur les boutons et les pointages. Réglage ⚙ → Effets visuels."
+    "versionCode": 204,
+    "versionName": "2.0.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.4.apk",
+    "notes": "Petite ligne des fêtes à partir du 19 décembre. Onglet Contacts : numéros utiles et « Que faire si… »."
   },
   "gerant": {
-    "versionCode": 203,
-    "versionName": "2.0.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.3.apk",
-    "notes": "Décembre : photo du flamboyant, Père Noël en traîneau animé, pétales et fleurs, boules dorées, flocons, étoiles ; logo mis en valeur."
+    "versionCode": 204,
+    "versionName": "2.0.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.4.apk",
+    "notes": "Ligne des fêtes (à partir du 19/12). 9 fiches « Que faire si… » officielles du réseau, en brouillon : à relire et publier dans Réglages."
   }
 }
