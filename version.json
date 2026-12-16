@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 192,
-    "versionName": "1.9.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.9.2.apk",
-    "notes": "Nouveau style sur tous les onglets ; Messages en couleurs ; message clair si la base ne répond pas."
+    "versionCode": 200,
+    "versionName": "2.0.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.0.apk",
+    "notes": "Nouvelle version animée : petits effets sur les boutons et les pointages, petite voiture en visite. Réglage ⚙ → Effets visuels (Complets, Discrets ou Aucun)."
   },
   "gerant": {
     "versionCode": 200,
     "versionName": "2.0.0",
     "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.0.apk",
-    "notes": "Version animée : effets sur les boutons, les pointages, les onglets ; réglage Effets visuels. À essayer avec le mode essai avant les filles."
+    "notes": "Version animée : effets sur les boutons, les pointages, les onglets ; réglage Effets visuels."
   }
 }
