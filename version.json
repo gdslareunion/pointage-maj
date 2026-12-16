@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 148,
-    "versionName": "1.4.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.8.apk",
-    "notes": "Client ou lieu des visites, rappel d'arrivée le matin, bouton « Chercher une mise à jour »."
+    "versionCode": 150,
+    "versionName": "1.5.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.0.apk",
+    "notes": "Correction de l'installation des mises à jour sur les téléphones Xiaomi."
   },
   "gerant": {
-    "versionCode": 149,
-    "versionName": "1.4.9",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.9.apk",
-    "notes": "Bouton « ✕ Vu » pour effacer une remarque orange une fois vérifiée."
+    "versionCode": 150,
+    "versionName": "1.5.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.5.0.apk",
+    "notes": "Correction de l'installation des mises à jour sur les téléphones Xiaomi."
   }
 }
