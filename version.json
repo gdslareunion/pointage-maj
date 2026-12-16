@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 146,
-    "versionName": "1.4.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.6.apk",
-    "notes": "Vos prochains jours prévus, la voix des rappels corrigée, et les prochaines mises à jour sans appui."
+    "versionCode": 147,
+    "versionName": "1.4.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.7.apk",
+    "notes": "Notification quand la direction accepte ou refuse une demande de correction."
   },
   "gerant": {
-    "versionCode": 146,
-    "versionName": "1.4.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.6.apk",
-    "notes": "Vos prochains jours prévus, la voix des rappels corrigée, et les prochaines mises à jour sans appui."
+    "versionCode": 147,
+    "versionName": "1.4.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.4.7.apk",
+    "notes": "Notification quand la direction accepte ou refuse une demande de correction."
   }
 }
