@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 202,
-    "versionName": "2.0.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.2.apk",
-    "notes": "Version animée : effets sur les boutons et les pointages, petite voiture en visite, neige de décembre, « Bon week-end » le vendredi, avion en papier pour les messages. « Mes pense-bêtes » devient « À faire ». Réglage ⚙ → Effets visuels."
+    "versionCode": 203,
+    "versionName": "2.0.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.3.apk",
+    "notes": "Ambiance de décembre : flamboyant, Père Noël en traîneau, pétales, lumières et étoiles. Effets sur les boutons et les pointages. Réglage ⚙ → Effets visuels."
   },
   "gerant": {
-    "versionCode": 202,
-    "versionName": "2.0.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.2.apk",
-    "notes": "Neige et guirlande en décembre, jours fériés annoncés, Bon week-end, Bon retour de visite, avion en papier, logo pour actualiser."
+    "versionCode": 203,
+    "versionName": "2.0.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.3.apk",
+    "notes": "Décembre : photo du flamboyant, Père Noël en traîneau animé, pétales et fleurs, boules dorées, flocons, étoiles ; logo mis en valeur."
   }
 }
