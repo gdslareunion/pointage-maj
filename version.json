@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 200,
-    "versionName": "2.0.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.0.apk",
-    "notes": "Nouvelle version animée : petits effets sur les boutons et les pointages, petite voiture en visite. Réglage ⚙ → Effets visuels (Complets, Discrets ou Aucun)."
+    "versionCode": 201,
+    "versionName": "2.0.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.1.apk",
+    "notes": "Version animée : petits effets sur les boutons et les pointages, petite voiture en visite. « Mes pense-bêtes » s'appelle maintenant « À faire ». Réglage ⚙ → Effets visuels."
   },
   "gerant": {
-    "versionCode": 200,
-    "versionName": "2.0.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.0.apk",
-    "notes": "Version animée : effets sur les boutons, les pointages, les onglets ; réglage Effets visuels."
+    "versionCode": 201,
+    "versionName": "2.0.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.1.apk",
+    "notes": "« Mes pense-bêtes » devient « À faire »."
   }
 }
