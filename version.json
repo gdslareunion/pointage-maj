@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 170,
-    "versionName": "1.7.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.7.0.apk",
-    "notes": "Onglet Contacts en couleurs par secteur, flèches bien visibles pour l'explication de chaque organisme, recherche. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
+    "versionCode": 180,
+    "versionName": "1.8.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.8.0.apk",
+    "notes": "Contacts : favoris ⭐, notes partagées, horaires, partager un contact ; 📇 contacts utiles à côté de chaque visite. Onglet Équipe, demandes de congé, « Y aller », pense-bêtes."
   },
   "gerant": {
-    "versionCode": 170,
-    "versionName": "1.7.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.7.0.apk",
-    "notes": "Contacts : une couleur par secteur (Sud, Nord, Est, Ouest, toute l'île) et flèches bien visibles."
+    "versionCode": 180,
+    "versionName": "1.8.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_1.8.0.apk",
+    "notes": "Contacts : favoris, notes partagées, horaires, partager ; contacts utiles par visite ; fiches « Que faire si… » à relire et publier dans Réglages."
   }
 }
