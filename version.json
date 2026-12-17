@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 207,
-    "versionName": "2.0.7",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.7.apk",
-    "notes": "Contacts : les numéros de l'agence, de l'astreinte et de l'équipe tout en haut. Un retard rattrapé le soir n'est plus compté comme retard."
+    "versionCode": 208,
+    "versionName": "2.0.8",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.8.apk",
+    "notes": "Petits messages après chaque pointage : bon appétit, bonne route, bonne visite, bon retour…"
   },
   "gerant": {
-    "versionCode": 207,
-    "versionName": "2.0.7",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.7.apk",
-    "notes": "Nouvelle règle du retard (rattrapé le soir, pause de 1 h 30), heures de pause dans le Relevé, numéros de l'équipe en haut de Contacts."
+    "versionCode": 208,
+    "versionName": "2.0.8",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.8.apk",
+    "notes": "Petits messages après chaque pointage des salariées (bon appétit, bonne route, bonne visite, bon retour)."
   }
 }
