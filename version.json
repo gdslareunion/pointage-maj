@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 211,
-    "versionName": "2.1.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.1.apk",
-    "notes": "Nouveau : « 💡 Une idée pour améliorer l'appli ? » en bas de l'écran Pointer. Vos idées arrivent directement à Jimmy."
+    "versionCode": 212,
+    "versionName": "2.1.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.2.apk",
+    "notes": "Nouveau : « ⚠️ L'appli a un défaut ? Signalez-le », sous le bouton des idées. Le défaut arrive directement à Jimmy. La carte des visites a maintenant un bouton « Fermer » bien visible."
   },
   "gerant": {
-    "versionCode": 211,
-    "versionName": "2.1.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.1.apk",
-    "notes": "Idées de l'équipe : lire et répondre aux idées de Leslie et Salomé (Réglages)."
+    "versionCode": 212,
+    "versionName": "2.1.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.2.apk",
+    "notes": "Réglages : « Idées » et « Défauts signalés » en deux rubriques séparées. Qui est là : les visites prévues se déroulent d'un appui. Carte : bouton « Fermer » visible en haut et en bas."
   }
 }
