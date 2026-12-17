@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 206,
-    "versionName": "2.0.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.6.apk",
-    "notes": "« Mes heures » : flèches pour revoir les semaines et mois passés et confirmer le bon mois. Chez un client, la voiture est garée et le bouton devient « Autre visite ». Petites corrections."
+    "versionCode": 207,
+    "versionName": "2.0.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.7.apk",
+    "notes": "Contacts : les numéros de l'agence, de l'astreinte et de l'équipe tout en haut. Un retard rattrapé le soir n'est plus compté comme retard."
   },
   "gerant": {
-    "versionCode": 206,
-    "versionName": "2.0.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.6.apk",
-    "notes": "Vérification complète : cases Retard/Oubli du Relevé qui trient, pastille sans les essais, remarques de pointages incohérents, Paie sur le mois précédent en début de mois."
+    "versionCode": 207,
+    "versionName": "2.0.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.7.apk",
+    "notes": "Nouvelle règle du retard (rattrapé le soir, pause de 1 h 30), heures de pause dans le Relevé, numéros de l'équipe en haut de Contacts."
   }
 }
