@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 214,
-    "versionName": "2.1.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.4.apk",
-    "notes": "Nouveau : « ⚠️ L'appli a un défaut ? Signalez-le », sous le bouton des idées. Le défaut arrive directement à Jimmy. La carte des visites a maintenant un bouton « Fermer » bien visible."
+    "versionCode": 215,
+    "versionName": "2.1.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.5.apk",
+    "notes": "Nouveau : un rappel à 12 h 05 pour penser à pointer « Départ en pause », et à 13 h 45 si aucune pause n'a été pointée. Bouton « ⚠️ L'appli a un défaut ? Signalez-le » sous le bouton des idées."
   },
   "gerant": {
-    "versionCode": 214,
-    "versionName": "2.1.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.4.apk",
-    "notes": "Qui est là et Relevé : les visites prévues se déroulent d'un appui, une petite carte par visite. Texte plus clair quand une salariée a une ancienne version."
+    "versionCode": 215,
+    "versionName": "2.1.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.5.apk",
+    "notes": "Alerte des visites non pointées plus fiable (vérifiée toutes les 15 min par la Messagerie active), avec l'heure de la dernière vérification dans Réglages → Rappels. Rappels de pause pour les salariées."
   }
 }
