@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 210,
-    "versionName": "2.1.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.0.apk",
-    "notes": "Au départ en visite, choisissez le véhicule pris (la 208 est déjà proposée)."
+    "versionCode": 211,
+    "versionName": "2.1.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.1.apk",
+    "notes": "Nouveau : « 💡 Une idée pour améliorer l'appli ? » en bas de l'écran Pointer. Vos idées arrivent directement à Jimmy."
   },
   "gerant": {
-    "versionCode": 210,
-    "versionName": "2.1.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.0.apk",
-    "notes": "Véhicules : liste modifiable (nom et plaque), choix au départ en visite, carnet des véhicules (qui avait quel véhicule)."
+    "versionCode": 211,
+    "versionName": "2.1.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.1.apk",
+    "notes": "Idées de l'équipe : lire et répondre aux idées de Leslie et Salomé (Réglages)."
   }
 }
