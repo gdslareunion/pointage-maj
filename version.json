@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 208,
-    "versionName": "2.0.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.8.apk",
-    "notes": "Petits messages après chaque pointage : bon appétit, bonne route, bonne visite, bon retour…"
+    "versionCode": 209,
+    "versionName": "2.0.9",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.9.apk",
+    "notes": "Vos VAD d'Outlook dans l'appli, bouton « Je préviens d'un retard », carte des visites du jour, pointage sans réseau compté à la vraie heure."
   },
   "gerant": {
-    "versionCode": 208,
-    "versionName": "2.0.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.8.apk",
-    "notes": "Petits messages après chaque pointage des salariées (bon appétit, bonne route, bonne visite, bon retour)."
+    "versionCode": 209,
+    "versionName": "2.0.9",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.0.9.apk",
+    "notes": "Notifications de visite non pointée, retards prévenus, carte des visites du jour, VAD d'Outlook, pointages sans réseau à la vraie heure, contacts fermés."
   }
 }
