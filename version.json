@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 230,
-    "versionName": "2.3.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.0.apk",
-    "notes": "Des pages plus claires. La météo du jour, des photos de La Réunion et des animaux animés, à choisir dans la roue ⚙ → « Photo et animaux ». Le paille-en-queue apporte vos messages."
+    "versionCode": 231,
+    "versionName": "2.3.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.1.apk",
+    "notes": "Des pages plus claires et la météo du jour. Photos de La Réunion et animaux animés, à choisir sur leur nouvelle page : roue ⚙ → « Photo et animaux ». Le paille-en-queue apporte vos messages."
   },
   "gerant": {
-    "versionCode": 230,
-    "versionName": "2.3.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.0.apk",
-    "notes": "Pages plus claires, « Ce matin » dans Qui est là, photos et animaux au choix (Réglages → Appli), le paille-en-queue apporte les messages."
+    "versionCode": 231,
+    "versionName": "2.3.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.1.apk",
+    "notes": "Réglages rangés par thème, « Photo et animaux » tout en haut, le gecko sur le Relevé et l'endormi dans Qui est là."
   }
 }
