@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 221,
-    "versionName": "2.2.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.1.apk",
-    "notes": "APA / PCH : sous chaque montant, la participation selon les ressources est rappelée (texte officiel). Touche « APA / PCH à domicile », bouton « ← Retour »."
+    "versionCode": 230,
+    "versionName": "2.3.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.0.apk",
+    "notes": "Des pages plus claires. La météo du jour, des photos de La Réunion et des animaux animés, à choisir dans la roue ⚙ → « Photo et animaux ». Le paille-en-queue apporte vos messages."
   },
   "gerant": {
-    "versionCode": 221,
-    "versionName": "2.2.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.1.apk",
-    "notes": "APA / PCH : la participation selon les ressources est rappelée sous chaque montant (texte officiel de service-public.fr)."
+    "versionCode": 230,
+    "versionName": "2.3.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.0.apk",
+    "notes": "Pages plus claires, « Ce matin » dans Qui est là, photos et animaux au choix (Réglages → Appli), le paille-en-queue apporte les messages."
   }
 }
