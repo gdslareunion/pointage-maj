@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 216,
-    "versionName": "2.1.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.6.apk",
-    "notes": "Les jours fériés sont annoncés dès le dernier jour travaillé avant (avec une notification). Les annonces de Jimmy s'affichent en haut de l'écran. Rappels de pause et bouton « L'appli a un défaut ? Signalez-le »."
+    "versionCode": 217,
+    "versionName": "2.1.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.7.apk",
+    "notes": "Nouveau « Une question ? » : trois touches L'appli, Convention collective et DUER (risques). Posez votre question avec vos mots, l'appli cite les textes officiels du réseau. « Une idée pour l'appli » et « Un défaut de l'appli » sont maintenant côte à côte."
   },
   "gerant": {
-    "versionCode": 216,
-    "versionName": "2.1.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.6.apk",
-    "notes": "Nouveau dans Réglages : « 📣 Annonce pour l'équipe », affichée chez les filles sans mise à jour. Jours fériés annoncés dès le dernier jour travaillé avant."
+    "versionCode": 217,
+    "versionName": "2.1.7",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.7.apk",
+    "notes": "Nouveau dans Réglages : « 📖 Une question ? Convention ou DUER », recherche avec vos mots dans la convention collective, les fiches RH du réseau et le DUER."
   }
 }
