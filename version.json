@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 215,
-    "versionName": "2.1.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.5.apk",
-    "notes": "Nouveau : un rappel à 12 h 05 pour penser à pointer « Départ en pause », et à 13 h 45 si aucune pause n'a été pointée. Bouton « ⚠️ L'appli a un défaut ? Signalez-le » sous le bouton des idées."
+    "versionCode": 216,
+    "versionName": "2.1.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.6.apk",
+    "notes": "Les jours fériés sont annoncés dès le dernier jour travaillé avant (avec une notification). Les annonces de Jimmy s'affichent en haut de l'écran. Rappels de pause et bouton « L'appli a un défaut ? Signalez-le »."
   },
   "gerant": {
-    "versionCode": 215,
-    "versionName": "2.1.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.5.apk",
-    "notes": "Alerte des visites non pointées plus fiable (vérifiée toutes les 15 min par la Messagerie active), avec l'heure de la dernière vérification dans Réglages → Rappels. Rappels de pause pour les salariées."
+    "versionCode": 216,
+    "versionName": "2.1.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.6.apk",
+    "notes": "Nouveau dans Réglages : « 📣 Annonce pour l'équipe », affichée chez les filles sans mise à jour. Jours fériés annoncés dès le dernier jour travaillé avant."
   }
 }
