@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 220,
-    "versionName": "2.2.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.0.apk",
-    "notes": "Nouvelle touche « APA / PCH à domicile » sous « Une question ? » : les règles officielles (service-public.fr, Département, MDPH). Bouton « ← Retour », et l'appli propose l'autre texte quand la réponse y est."
+    "versionCode": 221,
+    "versionName": "2.2.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.1.apk",
+    "notes": "APA / PCH : sous chaque montant, la participation selon les ressources est rappelée (texte officiel). Touche « APA / PCH à domicile », bouton « ← Retour »."
   },
   "gerant": {
-    "versionCode": 220,
-    "versionName": "2.2.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.0.apk",
-    "notes": "Réglages, « Une question ? » : APA / PCH à domicile en plus de la Convention et du DUER. Bouton « ← Retour » et renvoi vers le bon texte."
+    "versionCode": 221,
+    "versionName": "2.2.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.1.apk",
+    "notes": "APA / PCH : la participation selon les ressources est rappelée sous chaque montant (texte officiel de service-public.fr)."
   }
 }
