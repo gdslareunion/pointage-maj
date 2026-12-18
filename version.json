@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 218,
-    "versionName": "2.1.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.8.apk",
-    "notes": "Nouveau « Une question ? » : trois touches L'appli, Convention collective et DUER (risques). Posez votre question avec vos mots, l'appli cite les textes officiels du réseau. « Une idée pour l'appli » et « Un défaut de l'appli » sont côte à côte."
+    "versionCode": 220,
+    "versionName": "2.2.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.0.apk",
+    "notes": "Nouvelle touche « APA / PCH à domicile » sous « Une question ? » : les règles officielles (service-public.fr, Département, MDPH). Bouton « ← Retour », et l'appli propose l'autre texte quand la réponse y est."
   },
   "gerant": {
-    "versionCode": 218,
-    "versionName": "2.1.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.1.8.apk",
-    "notes": "Corrige la fermeture de l'appli en ouvrant « Une question ? ». Réglages : « 📖 Une question ? Convention ou DUER »."
+    "versionCode": 220,
+    "versionName": "2.2.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.2.0.apk",
+    "notes": "Réglages, « Une question ? » : APA / PCH à domicile en plus de la Convention et du DUER. Bouton « ← Retour » et renvoi vers le bon texte."
   }
 }
