@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 235,
-    "versionName": "2.3.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.5.apk",
-    "notes": "La baleine saute comme en vrai, le traîneau de Noël passe plus joliment, et l'endormi marche sur une branche claire. Dans Mes heures, le nom du jour n'est plus coupé."
+    "versionCode": 236,
+    "versionName": "2.3.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.6.apk",
+    "notes": "Le saut de la baleine et le décor de Noël sont plus fluides. L'endormi marche sur une branche claire, et dans Mes heures le nom du jour n'est plus coupé."
   },
   "gerant": {
-    "versionCode": 235,
-    "versionName": "2.3.5",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.5.apk",
-    "notes": "Baleine et traîneau de Noël plus naturels, branche claire sous l'endormi. Mes heures : le nom du jour n'est plus coupé."
+    "versionCode": 236,
+    "versionName": "2.3.6",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.6.apk",
+    "notes": "Le saut de la baleine et le décor de Noël sont plus fluides."
   }
 }
