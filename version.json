@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 234,
-    "versionName": "2.3.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.4.apk",
-    "notes": "Les photos du haut se voient presque en entier et se réduisent quand on glisse vers le haut. Dans Contacts, toutes les rubriques sont repliées en arrivant : touchez celle que vous voulez ouvrir."
+    "versionCode": 235,
+    "versionName": "2.3.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.5.apk",
+    "notes": "La baleine saute comme en vrai, le traîneau de Noël passe plus joliment, et l'endormi marche sur une branche claire. Dans Mes heures, le nom du jour n'est plus coupé."
   },
   "gerant": {
-    "versionCode": 234,
-    "versionName": "2.3.4",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.4.apk",
-    "notes": "Qui est là : la version de l'appli de chacune, à son dernier pointage, avec la date. Contacts : toutes les rubriques sont repliées en arrivant."
+    "versionCode": 235,
+    "versionName": "2.3.5",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.5.apk",
+    "notes": "Baleine et traîneau de Noël plus naturels, branche claire sous l'endormi. Mes heures : le nom du jour n'est plus coupé."
   }
 }
