@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 231,
-    "versionName": "2.3.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.1.apk",
-    "notes": "Des pages plus claires et la météo du jour. Photos de La Réunion et animaux animés, à choisir sur leur nouvelle page : roue ⚙ → « Photo et animaux ». Le paille-en-queue apporte vos messages."
+    "versionCode": 232,
+    "versionName": "2.3.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.2.apk",
+    "notes": "L'écran « Pointer » et le haut des pages sont plus légers : on voit enfin la photo. L'endormi marche sur une bande en bois et le gecko traverse « Mes heures » en diagonale. Animaux et photo : roue ⚙ → « Photo et animaux »."
   },
   "gerant": {
-    "versionCode": 231,
-    "versionName": "2.3.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.1.apk",
-    "notes": "Réglages rangés par thème, « Photo et animaux » tout en haut, le gecko sur le Relevé et l'endormi dans Qui est là."
+    "versionCode": 232,
+    "versionName": "2.3.2",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.2.apk",
+    "notes": "Haut des pages plus léger partout. L'endormi marche sur une bande en bois dans Qui est là, le gecko traverse le Relevé en diagonale. Chez les salariées, l'écran « Pointer » est allégé."
   }
 }
