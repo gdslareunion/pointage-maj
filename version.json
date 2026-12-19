@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 232,
-    "versionName": "2.3.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.2.apk",
-    "notes": "L'écran « Pointer » et le haut des pages sont plus légers : on voit enfin la photo. L'endormi marche sur une bande en bois et le gecko traverse « Mes heures » en diagonale. Animaux et photo : roue ⚙ → « Photo et animaux »."
+    "versionCode": 233,
+    "versionName": "2.3.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.3.apk",
+    "notes": "Les photos du haut se voient presque en entier. En glissant vers le haut, la photo se réduit et laisse la place : le titre reste visible. Le gecko est plus net."
   },
   "gerant": {
-    "versionCode": 232,
-    "versionName": "2.3.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.2.apk",
-    "notes": "Haut des pages plus léger partout. L'endormi marche sur une bande en bois dans Qui est là, le gecko traverse le Relevé en diagonale. Chez les salariées, l'écran « Pointer » est allégé."
+    "versionCode": 233,
+    "versionName": "2.3.3",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.3.apk",
+    "notes": "Les photos du haut se voient presque en entier. En glissant vers le haut, la photo se réduit et le titre reste visible. Le gecko est plus net."
   }
 }
