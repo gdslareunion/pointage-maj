@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 233,
-    "versionName": "2.3.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.3.apk",
-    "notes": "Les photos du haut se voient presque en entier. En glissant vers le haut, la photo se réduit et laisse la place : le titre reste visible. Le gecko est plus net."
+    "versionCode": 234,
+    "versionName": "2.3.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.4.apk",
+    "notes": "Les photos du haut se voient presque en entier et se réduisent quand on glisse vers le haut. Dans Contacts, toutes les rubriques sont repliées en arrivant : touchez celle que vous voulez ouvrir."
   },
   "gerant": {
-    "versionCode": 233,
-    "versionName": "2.3.3",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.3.apk",
-    "notes": "Les photos du haut se voient presque en entier. En glissant vers le haut, la photo se réduit et le titre reste visible. Le gecko est plus net."
+    "versionCode": 234,
+    "versionName": "2.3.4",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.4.apk",
+    "notes": "Qui est là : la version de l'appli de chacune, à son dernier pointage, avec la date. Contacts : toutes les rubriques sont repliées en arrivant."
   }
 }
