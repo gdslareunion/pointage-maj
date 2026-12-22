@@ -6,9 +6,9 @@
     "notes": "Nouvelle touche « Visite terminée » : appuyez dessus en sortant de chez le client."
   },
   "gerant": {
-    "versionCode": 238,
-    "versionName": "2.3.8",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.8.apk",
-    "notes": "Touche « Visite terminée » pour les salariées : l'heure de sortie et la durée chez le client sont dans le relevé."
+    "versionCode": 239,
+    "versionName": "2.3.9",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.9.apk",
+    "notes": "Pointages refusés : touchez le bandeau puis « Vu » pour l'enlever."
   }
 }
