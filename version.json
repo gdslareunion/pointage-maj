@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 236,
-    "versionName": "2.3.6",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.6.apk",
-    "notes": "Le saut de la baleine et le décor de Noël sont plus fluides. L'endormi marche sur une branche claire, et dans Mes heures le nom du jour n'est plus coupé."
+    "versionCode": 238,
+    "versionName": "2.3.8",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.8.apk",
+    "notes": "Nouvelle touche « Visite terminée » : appuyez dessus en sortant de chez le client."
   },
   "gerant": {
-    "versionCode": 237,
-    "versionName": "2.3.7",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.7.apk",
-    "notes": "Qui est là : chaque véhicule en haut de l'écran, sorti ou à l'agence, avec qui et depuis quand."
+    "versionCode": 238,
+    "versionName": "2.3.8",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.3.8.apk",
+    "notes": "Touche « Visite terminée » pour les salariées : l'heure de sortie et la durée chez le client sont dans le relevé."
   }
 }
