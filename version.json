@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 241,
-    "versionName": "2.4.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.4.1.apk",
-    "notes": "Demandes : les prochains jours fériés. Équipe : le planning s'affiche aussi en calendrier."
+    "versionCode": 250,
+    "versionName": "2.5.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.5.0.apk",
+    "notes": "Véhicules : quand la direction prend un véhicule, vous le voyez sur l'accueil et au départ en visite."
   },
   "gerant": {
-    "versionCode": 240,
-    "versionName": "2.4.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.4.0.apk",
-    "notes": "Relevé : vous pouvez ajouter un pointage oublié, ou toucher un pointage pour corriger son heure."
+    "versionCode": 250,
+    "versionName": "2.5.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.5.0.apk",
+    "notes": "Qui est là : touchez un véhicule pour indiquer que vous le prenez. L'équipe le voit."
   }
 }
