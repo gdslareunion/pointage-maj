@@ -1,9 +1,9 @@
 {
   "salariees": {
-    "versionCode": 240,
-    "versionName": "2.4.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.4.0.apk",
-    "notes": "Mes heures : si la direction ajoute ou corrige un pointage, vous le voyez sous le jour concerné, avec le motif."
+    "versionCode": 241,
+    "versionName": "2.4.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.4.1.apk",
+    "notes": "Demandes : les prochains jours fériés. Équipe : le planning s'affiche aussi en calendrier."
   },
   "gerant": {
     "versionCode": 240,
