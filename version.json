@@ -1,9 +1,9 @@
 {
   "salariees": {
-    "versionCode": 250,
-    "versionName": "2.5.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.5.0.apk",
-    "notes": "Véhicules : quand la direction prend un véhicule, vous le voyez sur l'accueil et au départ en visite."
+    "versionCode": 261,
+    "versionName": "2.6.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.6.1.apk",
+    "notes": "Réservation des véhicules : touchez Réserver sur l'accueil, choisissez le jour et l'heure."
   },
   "gerant": {
     "versionCode": 261,
