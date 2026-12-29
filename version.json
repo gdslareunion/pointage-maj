@@ -6,9 +6,9 @@
     "notes": "Véhicules : quand la direction prend un véhicule, vous le voyez sur l'accueil et au départ en visite."
   },
   "gerant": {
-    "versionCode": 251,
-    "versionName": "2.5.1",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.5.1.apk",
-    "notes": "Carnet des véhicules : toutes les sorties du mois, avec les totaux et un export Excel."
+    "versionCode": 260,
+    "versionName": "2.6.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.6.0.apk",
+    "notes": "Réservation des véhicules : touchez le véhicule dans Qui est là, puis Réserver pour plus tard."
   }
 }
