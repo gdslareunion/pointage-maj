@@ -1,14 +1,14 @@
 {
   "salariees": {
-    "versionCode": 262,
-    "versionName": "2.6.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.6.2.apk",
-    "notes": "Contacts : fiches plus complètes (mail, autre téléphone, précisions)."
+    "versionCode": 270,
+    "versionName": "2.7.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.7.0.apk",
+    "notes": "Les infos de la direction s'affichent en grand. Touchez J'ai lu pour confirmer."
   },
   "gerant": {
-    "versionCode": 262,
-    "versionName": "2.6.2",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.6.2.apk",
-    "notes": "Contacts : bouton Ajouter un contact en haut de l'onglet, avec mail, adresse et autre téléphone. Le crayon permet de modifier."
+    "versionCode": 270,
+    "versionName": "2.7.0",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.7.0.apk",
+    "notes": "Messages : bouton Envoyer une info, à toute l'équipe ou aux personnes choisies. Vous voyez qui l'a lue."
   }
 }
