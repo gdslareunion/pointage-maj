@@ -6,9 +6,9 @@
     "notes": "Les infos de la direction s'affichent en grand. Touchez J'ai lu pour confirmer."
   },
   "gerant": {
-    "versionCode": 270,
-    "versionName": "2.7.0",
-    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.7.0.apk",
-    "notes": "Messages : bouton Envoyer une info, à toute l'équipe ou aux personnes choisies. Vous voyez qui l'a lue."
+    "versionCode": 271,
+    "versionName": "2.7.1",
+    "url": "https://raw.githubusercontent.com/gdslareunion/pointage-maj/main/Pointage_GSAS_2.7.1.apk",
+    "notes": "Une annonce peut partir aussi en info, affichée en grand chez l'équipe jusqu'à J'ai lu."
   }
 }
